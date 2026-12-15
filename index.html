@@ -33,18 +33,23 @@
     font-weight: 700;
   }
   p { margin: 0 0 1rem; }
-  ul { margin: 0 0 1rem; padding-left: 1.2rem; }
-  li { margin: 0 0 0.25rem; }
   a { color: #0b5cad; text-underline-offset: 2px; }
-  .contact a { display: inline-block; }
+  .koha {
+    margin: 0 0 0.5rem;
+    padding: 0.85rem 1rem;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #333333;
+  }
+  .koha strong { font-weight: 700; }
   .rule { height: 1px; background: #e2e2e2; border: 0; margin: 2rem 0 0; }
-  footer { max-width: 40rem; margin: 1.25rem auto 0; font-size: 0.95rem; color: #4a4a4a; }
   @media (prefers-color-scheme: dark) {
     body { background: #14161a; color: #ececec; }
     h2 { color: #a9a9a9; }
     a { color: #7fb6f0; }
+    .koha { border-color: #2c3037; color: #d6d6d6; }
     .rule { background: #2c3037; }
-    footer { color: #b4b4b4; }
   }
 </style>
 </head>
@@ -54,6 +59,8 @@
 
   <p>Deployment and configuration of Koha for academic and institutional libraries: installation, version upgrades and security patching, data migration, catalogue and circulation workflow setup, Arabic and RTL handling, and integrations with other systems over Koha's REST and SRU interfaces.</p>
 
+  <p class="koha">Koha is a free and open source integrated library system. Documentation, releases and community support are at the <a href="https://www.koha-community.org">Koha Community website</a> (koha-community.org).</p>
+
   <h2>Background</h2>
   <p>Deployed, configured and supported Koha across the branches of an academic library in Riyadh, and built the portal that connects Koha to a Laravel backend over REST and SRU.</p>
 
@@ -61,15 +68,12 @@
   <p>Remote from Egypt (UTC+2), on site across the Gulf and Middle East.</p>
 
   <h2>Contact</h2>
-  <p class="contact">
+  <p>
     <a href="mailto:mamod.mohamed@gmail.com">mamod.mohamed@gmail.com</a><br>
     <a href="tel:+201008103949">+20 100 810 3949</a>
   </p>
 
   <hr class="rule">
 </main>
-<footer>
-  <p>Koha is a free and open source integrated library system. Documentation, releases and community support are at the <a href="https://www.koha-community.org">Koha Community website</a> (koha-community.org).</p>
-</footer>
 </body>
 </html>
