@@ -4,31 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mahmoud Mohamed - Koha ILS implementation and support (Egypt)</title>
-<meta name="description" content="Deployment and configuration of Koha ILS for academic and institutional libraries: installation, upgrades and security patching, data migration, catalogue and circulation setup, Arabic and RTL handling, REST and SRU integrations.">
+<meta name="description" content="Koha ILS installation, upgrades, data migration, Arabic and RTL catalogues, staff training and ongoing support, from Egypt for libraries in Egypt and the Gulf.">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
   body {
     margin: 0;
-    padding: 2rem 1.25rem 3rem;
+    padding: 2.5rem 1.25rem 3.5rem;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size: 18px;
-    line-height: 1.6;
+    line-height: 1.62;
     color: #1b1b1b;
     background: #ffffff;
   }
-  main { max-width: 40rem; margin: 0 auto; }
-  h1 {
-    font-size: 1.6rem;
-    line-height: 1.3;
-    margin: 0 0 1.5rem;
-    font-weight: 700;
-  }
+  main { max-width: 42rem; margin: 0 auto; }
+  h1 { font-size: 1.65rem; line-height: 1.28; margin: 0 0 0.4rem; font-weight: 700; }
+  .where { margin: 0 0 1.6rem; color: #5a5a5a; font-size: 0.95rem; }
   h2 {
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     text-transform: uppercase;
-    letter-spacing: 0.08em;
-    margin: 2rem 0 0.4rem;
+    letter-spacing: 0.09em;
+    margin: 2.4rem 0 0.7rem;
     color: #5a5a5a;
     font-weight: 700;
   }
@@ -36,44 +32,78 @@
   a { color: #0b5cad; text-underline-offset: 2px; }
   .koha {
     margin: 0 0 0.5rem;
-    padding: 0.85rem 1rem;
+    padding: 0.9rem 1rem;
     border: 1px solid #dcdcdc;
+    border-left: 3px solid #0b5cad;
     border-radius: 6px;
     font-size: 0.95rem;
     color: #333333;
   }
   .koha strong { font-weight: 700; }
-  .rule { height: 1px; background: #e2e2e2; border: 0; margin: 2rem 0 0; }
+  ul.services { list-style: none; margin: 0; padding: 0; }
+  ul.services li { margin: 0 0 0.85rem; padding: 0 0 0 0; }
+  ul.services b { font-weight: 700; }
+  ul.plain { margin: 0 0 1rem; padding-left: 1.1rem; }
+  ul.plain li { margin: 0 0 0.5rem; }
+  .contact { font-size: 1rem; }
+  .contact div { margin: 0 0 0.35rem; }
+  .rule { height: 1px; background: #e2e2e2; border: 0; margin: 2.6rem 0 0; }
+  footer { margin-top: 1rem; font-size: 0.85rem; color: #6a6a6a; }
   @media (prefers-color-scheme: dark) {
     body { background: #14161a; color: #ececec; }
-    h2 { color: #a9a9a9; }
+    h2, .where, footer { color: #a9a9a9; }
     a { color: #7fb6f0; }
-    .koha { border-color: #2c3037; color: #d6d6d6; }
+    .koha { border-color: #2c3037; border-left-color: #7fb6f0; color: #d6d6d6; }
     .rule { background: #2c3037; }
   }
 </style>
 </head>
 <body>
 <main>
-  <h1>Mahmoud Mohamed - Koha ILS implementation and support (Egypt)</h1>
 
-  <p>Deployment and configuration of Koha for academic and institutional libraries: installation, version upgrades and security patching, data migration, catalogue and circulation workflow setup, Arabic and RTL handling, and integrations with other systems over Koha's REST and SRU interfaces.</p>
+  <h1>Mahmoud Mohamed &mdash; Koha ILS implementation and support</h1>
+  <p class="where">Egypt &middot; remote from Cairo (UTC+2) &middot; on site in Egypt and the Gulf</p>
 
-  <p class="koha">Koha is a free and open source integrated library system. Documentation, releases and community support are at the <a href="https://www.koha-community.org">Koha Community website</a> (koha-community.org).</p>
+  <p>I install, upgrade and support Koha for academic and institutional libraries, with a speciality in Arabic catalogues and right-to-left interfaces. Remote work from Egypt, on-site visits when the job needs hands on the server or staff in a room.</p>
+
+  <div class="koha">
+    <strong>Koha Community:</strong> Koha is free and open source software, built and documented by the Koha Community. Releases, documentation and community support are at
+    <a href="https://koha-community.org/">koha-community.org</a>, and the community&rsquo;s directory of support providers is at
+    <a href="https://koha-community.org/support/paid-support/">koha-community.org/support/paid-support</a>.
+  </div>
+
+  <h2>What I do</h2>
+  <ul class="services">
+    <li><b>Installation and deployment.</b> A new Koha on your own server or a fresh one: Linux, Apache, MySQL or MariaDB, OPAC and staff interface set up around the library&rsquo;s own rules rather than the defaults.</li>
+    <li><b>Upgrades and security updates.</b> Moving a running installation to a current Koha release, tested on a copy first, with catalogue, circulation history and patron data intact.</li>
+    <li><b>Data migration.</b> Getting existing records into Koha: MARC21 import, Excel and exports from older systems, authority records, patrons and items, checked record by record before go-live.</li>
+    <li><b>Arabic and RTL catalogues.</b> Arabic records, right-to-left display in the OPAC and staff interface, Arabic search behaviour (including hamza and diacritics), and bilingual catalogues where both languages have to work.</li>
+    <li><b>Cataloguing and circulation setup.</b> MARC frameworks, circulation and fine rules, holds, patron categories, and the reports library staff actually ask for.</li>
+    <li><b>Integrations.</b> Koha&rsquo;s REST API, SRU and ILS-DI, connecting Koha to the systems a library already runs instead of replacing them.</li>
+    <li><b>Training and handover.</b> Staff training on cataloguing, circulation, acquisitions and reports, in Arabic or English, with short written notes the staff can go back to.</li>
+    <li><b>Ongoing support.</b> Remote support in Arabic and English, during Egypt and Gulf working hours.</li>
+  </ul>
 
   <h2>Background</h2>
-  <p>Deployed, configured and supported Koha across the branches of an academic library in Riyadh, and built the portal that connects Koha to a Laravel backend over REST and SRU.</p>
+  <ul class="plain">
+    <li>Deployed, configured and supported Koha across the branches of an academic library in Riyadh, and built the portal that connects that installation to a Laravel backend over REST and SRU.</li>
+    <li>Eleven years at Al Mandumah, working with Arabic library and information systems.</li>
+    <li>PHP and Laravel developer by trade, which is where the integration and migration side of the work comes from.</li>
+  </ul>
 
-  <h2>Work</h2>
-  <p>Remote from Egypt (UTC+2), on site across the Gulf and Middle East.</p>
+  <h2>Languages</h2>
+  <p>Arabic (native), English.</p>
 
   <h2>Contact</h2>
-  <p>
-    <a href="mailto:mamod.mohamed@gmail.com">mamod.mohamed@gmail.com</a><br>
-    <a href="tel:+201008103949">+20 100 810 3949</a>
-  </p>
+  <div class="contact">
+    <div>Email: <a href="mailto:mamod.mohamed@gmail.com">mamod.mohamed@gmail.com</a></div>
+    <div>Phone: <a href="tel:+201008103949">+20 100 810 3949</a></div>
+    <div>Cairo, Egypt (UTC+2)</div>
+  </div>
 
   <hr class="rule">
+  <footer>Mahmoud Mohamed &middot; Koha ILS implementation and support &middot; Egypt</footer>
+
 </main>
 </body>
 </html>
